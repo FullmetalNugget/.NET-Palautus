@@ -12,7 +12,8 @@ namespace PONG
 
             Raylib.InitWindow(screenWidth, screenHeight, "Pong");
             Raylib.SetTargetFPS(60);
-
+            
+            //Mailan koko
             float paddleSpeed = 400f;
             float paddleWidth = 15f;
             float paddleHeight = 80f;
@@ -22,6 +23,7 @@ namespace PONG
 
             int leftScore = 0;
             int rightScore = 0;
+
 
             Vector2 ballPos = new Vector2(screenWidth / 2, screenHeight / 2);
             Vector2 ballDir = new Vector2(1, 1);
@@ -41,6 +43,7 @@ namespace PONG
                 if (Raylib.IsKeyDown(KeyboardKey.Down))
                     rightPaddlePos.Y += paddleSpeed * fps;
 
+                //mailat ei mee yli ruudusta
                 leftPaddlePos.Y = Math.Clamp(leftPaddlePos.Y, 0, screenHeight - paddleHeight);
                 rightPaddlePos.Y = Math.Clamp(rightPaddlePos.Y, 0, screenHeight - paddleHeight);
 
